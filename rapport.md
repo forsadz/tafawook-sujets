@@ -230,3 +230,12 @@ Gestion-économie 2016 : ces épreuves étaient dans le seul PDF coupé de l'arc
 | bac-special serie-l | 2013, 2015 | italien | présent en 2014 et 2016 |
 | bac-special, toutes séries | 2013-2015 | education-islamique | présente seulement en 2016 |
 | bac-special serie-stmg | 2013-2015 | histoire-geographie | l'en-tête cite S, L et ES ; le sommaire de l'ONEFD ajoute STMG |
+
+## Ajout 2016-2026 (étape 2, 2027-01-01, non publié)
+
+- 1 062 PDF copiés depuis `sources-ressaisie/` vers `sujets/` sous les noms de `inventaire-2017-2026/inventaire.csv`. La source complète est dans `inventaire-2017-2026/` (non publié).
+- **2 206 entrées ajoutées**, l'index passe de 2 095 à **4 301 entrées**. Les épreuves communes ont une entrée par filière citée, avec `commune: true` et un seul PDF.
+- Nouveautés dans l'index : l'examen `cinquieme` (5e, filière `tronc`) ; la session `juillet`, pour la session exceptionnelle du bac 2017 (numero 2) ; le champ `partiel: true`, pour 42 entrées (10 PDF) d'amazigh qui n'ont que la partie kabyle.
+- `bac/2017/sciences-experimentales/mathematiques-sujet-2.pdf` : seules les pages 1 à 4 ont été gardées (le corrigé qui suivait existe déjà à part).
+- Contrôles : aucun identifiant ni aucune clé en double ; aucune empreinte SHA-256 en double dans `sujets/` ; chaque entrée pointe vers un fichier qui existe, avec le bon nombre de pages ; les fichiers par année correspondent à `inventaire-2017-2026/rapport-inventaire.md`.
+- Un PDF plus ancien n'a pas d'entrée, il était déjà là avant cet ajout : `sujets/bac/2008/technique-genie-electrique/philosophie-corrige.pdf`.
